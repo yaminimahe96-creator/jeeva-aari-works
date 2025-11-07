@@ -1,0 +1,144 @@
+.home {
+    background: linear-gradient(to right, #97531fe5, #caad09e5);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Nav bar*/
+.nav-item a:hover {
+    text-decoration: none;
+    color: #de050568 !important;
+    transform: translateY(-3px);
+
+
+}
+
+.navbar {
+    background: linear-gradient(to right, #97531fe5, #caad09e5);
+
+}
+
+.navbar .nav-link {
+    color: #411003 !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+.gallery-page{
+    background: linear-gradient(to right, #97531fe5, #caad09e5);
+
+}
+.gallery-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: 2px solid #97531fe5;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 215, 0, 0.3);
+}
+
+.gallery-img {
+  width: 100% !important;
+  height: 350px !important;
+  object-fit: cover !important;
+  border-radius: 10px;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+}
+.about-page{
+    background: linear-gradient(to right, #97531fe5, #caad09e5);
+min-height: 100vh;
+  padding-top: 200px;
+}
+
+.feature-item {
+  margin: 12px 0;
+  font-weight: 500;
+  transition: transform 0.2s ease;
+  color:white;
+}
+
+.feature-item:hover {
+  transform: translateX(5px);
+}
+.contact-page{
+    background: linear-gradient(to right, #97531fe5, #caad09e5);
+min-height: 100vh;
+  padding-top: 200px;
+}
+.contact-page i {
+  font-size: 1.2rem;
+  vertical-align: middle;
+}
+.social-links .btn {
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.social-links .btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+.social-links i {
+  font-size: 1.3rem;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.insta-round-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #E1306C;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.insta-round-btn:hover {
+  background: #c72563;
+  transform: scale(1.15);
+}
+.footer-bg {
+  background: #111; /* Deep black look */
+}
+
+/* Social Icon Style */
+.social-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  margin-left: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  color: white;
+}
+
+/* WhatsApp Color */
+.social-icon.whatsapp {
+  background: #25D366;
+}
+
+/* Instagram Color */
+.social-icon.instagram {
+  background: #E1306C;
+}
+
+.social-icon:hover {
+  transform: scale(1.15);
+}
